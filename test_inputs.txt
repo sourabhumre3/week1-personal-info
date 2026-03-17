@@ -1,0 +1,4 @@
+Pizza, Blue
+Burger, Red
+(Space input test)
+Long input test: VeryLongFoodNameExample
